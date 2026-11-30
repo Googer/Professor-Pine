@@ -94,12 +94,12 @@ describe('mega portraits', () => {
     expect(() => portraitNamesOf({ message: 'API rate limit exceeded' })).toThrow('not a tree');
   });
 
-  it('shows the portrait of a mega whose icon the list lacks, from PokeMiners', () => {
+  it('shows the portrait of a mega whose icon the list lacks, from JabLuszko’s assets', () => {
     expect(iconAddress(entry('malamar_mega'), source)).toBe(
       `${MEGA_PORTRAIT_BASE}pm687.fMEGA.portrait.png`,
     );
     expect(MEGA_PORTRAIT_BASE).toBe(
-      'https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Mega%20Portraits%20512x512/',
+      'https://raw.githubusercontent.com/JabLuszko/pogo_assets/master/Images/Mega%20Portraits%20512x512/',
     );
     expect(pokemonPicture(undefined, entry('mewtwo_mega_y'), source)).toBe(
       `${MEGA_PORTRAIT_BASE}pm150.fMEGA_Y.portrait.png`,
