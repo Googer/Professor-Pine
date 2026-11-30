@@ -125,3 +125,33 @@ To update: `./pine update` (it backs up first and migrates the database), then `
 
 @Pine Admins Questions? Ask here.
 ```
+
+## 5. The official post of 2.1.5 to 2.1.7
+
+**Not posted yet.** Drafted on 2026-11-29 (Matt: "Also generate release notes for 2.1.5 - 2.1.7 (last announced version was 2.1.4)"). One message, under Discord's 2,000 characters. The releases are in order, oldest first (Matt). Only 2.1.7 asks something of the admins: the address in their `pine-settings.json`. `@Pine Admins`: retype it so that it pings.
+
+```md
+**v2.1.5 to v2.1.7 Released**
+
+Newer game data, and updates to what Pine is built on.
+
+**2.1.5**
+- Newer versions of the Cloudflare tunnel (cloudflared 2026.11.1), the Docker socket proxy and the npm packages
+
+**2.1.6**
+- Updates with security fixes for the Cloudflare tunnel (cloudflared 2026.11.2); newer versions of the web server's file handling, image processing and development packages
+
+**2.1.7**
+- Pine's game data now comes from <https://github.com/alexelgt/game_masters>: the PokeMiners file it used was last updated in August. This adds Mega Clefable, Mega Staraptor, Mega Chandelure, Hisuian Sliggoo and Goodra, Minior's Meteor forms, newer costumes, Dynamax Pokémon and moves. `/rank` finds the new megas, also with a Pokémon's family
+- The pictures of megas without an icon now come from <https://github.com/JabLuszko/pogo_assets>, which has Mega Clefable's. If you set `megaPortraitsUrl` yourself, remove it or point it there
+- Minior without a form now has its Core stats, no longer its Meteor ones
+- Charmander, Charmeleon and Charizard in goggles count as costumes, not as forms of their own
+
+**To update, change your settings first.** Your `pine-settings.json` holds the old address, and an update does not change it. Under `gameData`, set:
+`"gameMasterUrl": "https://raw.githubusercontent.com/alexelgt/game_masters/master/GAME_MASTER.json",`
+Then run `./pine update`. If you already updated, run `./pine restart` after the change; the new data comes with the next daily refresh.
+- 2.1.7 downloads its game data anew at its first start, so the host must reach GitHub then
+- Coming from 2.1.x: no new commands to deploy, no change to the database. The update also fetches the newest MySQL 9.7 build
+
+@Pine Admins Questions? Ask here.
+```
