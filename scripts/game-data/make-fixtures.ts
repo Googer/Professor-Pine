@@ -24,7 +24,7 @@ import { iconNamesOf } from '../../src/domain/pogo/pokemon-icons.js';
 import { parseTextFile } from '../../src/domain/pogo/text.js';
 
 const GAME_MASTER_URL =
-  'https://raw.githubusercontent.com/PokeMiners/game_masters/master/latest/latest.json';
+  'https://raw.githubusercontent.com/alexelgt/game_masters/master/GAME_MASTER.json';
 const TEXT_URL =
   'https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Texts/Latest%20APK/English.txt';
 

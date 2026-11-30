@@ -180,7 +180,12 @@ describe('parseGameMaster: Pokémon', () => {
   });
 
   it('resolves a move referenced by number', () => {
-    expect(entry('zeraora').chargedMoves).toContain('PLASMA_FISTS');
+    const items = sampleItems();
+    numberPlasmaFists(items);
+    const { data: parsed, warnings } = parseWithWarnings(items);
+    const zeraora = parsed.pokemon.find((p) => p.key === 'zeraora');
+    expect(zeraora?.chargedMoves).toEqual(['PLASMA_FISTS']);
+    expect(warnings).toEqual([]);
   });
 
   it('copes with a species that has no moves and one with no English name yet', () => {
@@ -329,6 +334,13 @@ function item(items: Item[], templateId: string): Item {
   return found;
 }
 
+/** Gives Zeraora its move by number alone, as game masters before 2026-11 did. */
+function numberPlasmaFists(items: Item[]): void {
+  for (const id of ['V0807_POKEMON_ZERAORA', 'V0807_POKEMON_ZERAORA_NORMAL']) {
+    (item(items, id).data['pokemonSettings'] as Rec)['cinematicMoves'] = [497];
+  }
+}
+
 function parseWithWarnings(items: unknown): { data: GameData; warnings: string[] } {
   const warnings: string[] = [];
   const parsed = parseGameMaster(items, texts, (message) => warnings.push(message));
@@ -367,9 +379,10 @@ describe('parseGameMaster: warnings and gaps in a changed game master', () => {
       'RAZOR_LEAF_FAST',
     ]);
     expect(byId.warnings.some((w) => w.includes('VINE_WHIP_FAST'))).toBe(true);
-    const byNumber = parseWithWarnings(
-      sampleItems().filter((i) => i.templateId !== 'V0497_MOVE_PLASMA_FISTS'),
-    );
+    // A move of a number, as the game master gives one newer than its names.
+    const numbered = sampleItems().filter((i) => i.templateId !== 'V0497_MOVE_PLASMA_FISTS');
+    numberPlasmaFists(numbered);
+    const byNumber = parseWithWarnings(numbered);
     expect(byNumber.warnings.some((w) => w.includes('497'))).toBe(true);
   });
 
@@ -535,9 +548,9 @@ describe('parseGameMaster: costumes, megas and moves that cannot be taught by TM
     expect(data.costumes).toEqual([...data.costumes].sort());
   });
 
-  it('keeps every costume of the whole game master, Pikachu with its 68', () => {
+  it('keeps every costume of the whole game master, Pikachu with its 71', () => {
     const { costumes, aliases } = gameDataFixture();
-    expect(costumes.filter((id) => aliases[id] === 'pikachu')).toHaveLength(68);
+    expect(costumes.filter((id) => aliases[id] === 'pikachu')).toHaveLength(71);
     expect(costumes).toEqual(
       expect.arrayContaining(['pikachu_pxp_2026', 'corsola_spring_2026', 'psyduck_swim_2025']),
     );
@@ -545,6 +558,16 @@ describe('parseGameMaster: costumes, megas and moves that cannot be taught by TM
       expect(costumes, id).not.toContain(id);
     }
     expect(costumes).not.toContain('landorus');
+  });
+
+  it('takes the goggles of Charmander’s line, which the game master does not flag, for costumes', () => {
+    const { costumes, aliases, pokemon } = gameDataFixture();
+    for (const key of ['charmander', 'charmeleon', 'charizard']) {
+      const goggles = `${key}_goggles_2026`;
+      expect(costumes).toContain(goggles);
+      expect(aliases[goggles]).toBe(key);
+      expect(pokemon.some((one) => one.key === goggles)).toBe(false);
+    }
   });
 
   it('keeps the bare species when its formless item copies none of its forms', () => {
@@ -864,8 +887,9 @@ describe('what can Dynamax and Gigantamax (plan 8X-2)', () => {
       expect.arrayContaining(['machamp', 'toxtricity_amped', 'urshifu_rapid_strike', 'lapras']),
     );
     expect(maxBattles.gigantamax).not.toContain('sneasel');
-    // The game master of the fixture (2026-10-10) predates the lake trio's Max Battle Day.
-    expect(maxBattles.dynamax).not.toContain('uxie');
+    // The lake trio, since its Max Battle Day; Cresselia has had none.
+    expect(maxBattles.dynamax).toEqual(expect.arrayContaining(['uxie', 'mesprit', 'azelf']));
+    expect(maxBattles.dynamax).not.toContain('cresselia');
   });
 });
 
@@ -946,7 +970,7 @@ describe('what cannot be traded', () => {
 
 describe('the shape of the parsed data', () => {
   it('changes only together with GAME_DATA_VERSION: bump GAME_DATA_VERSION when this fails', () => {
-    expect(GAME_DATA_VERSION).toBe(9);
+    expect(GAME_DATA_VERSION).toBe(10);
     expect(Object.keys(data).sort()).toEqual([
       'aliases',
       'costumes',

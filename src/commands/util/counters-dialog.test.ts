@@ -147,14 +147,14 @@ describe('/counters: Change options…', () => {
   });
 
   it('opens and answers for a mega newer than the game data, with the average of its moves', async () => {
-    const made = await setup({ inPost: true, bossNamed: 'Mega Chandelure' });
+    const made = await setup({ inPost: true, bossNamed: 'Mega Sunflora' });
     const { token } = await made.ask();
     const form = formOf(await made.open(token, ALICE));
-    expect(form.title).toBe('Counters for Mega Chandelure');
+    expect(form.title).toBe('Counters for Mega Sunflora');
     expect(valuesIn(form, 'Boss moves')).toEqual(['average']);
     await made.submit(token, ALICE, { weather: 'RAINY' });
     expect(made.pokebattler.asked.at(-1)).toMatchObject({
-      boss: 'CHANDELURE_MEGA',
+      boss: 'SUNFLORA_MEGA',
       weather: 'RAINY',
     });
   });

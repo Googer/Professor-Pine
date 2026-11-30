@@ -82,7 +82,7 @@ export interface Move {
  * Bump on ANY change to what `parseGameMaster` produces: the shape of `GameData`, or the rules
  * that decide its contents. A saved cache with another version is discarded.
  */
-export const GAME_DATA_VERSION = 9;
+export const GAME_DATA_VERSION = 10;
 
 /** The highest level the PvP ranks look at (a best buddy); the game master should list it. */
 export const PVP_MAX_LEVEL = 51;
@@ -171,7 +171,8 @@ function number(value: unknown): number {
 const REGIONS = ['ALOLA', 'GALARIAN', 'HISUIAN', 'PALDEA'];
 /**
  * Appearance-only forms that are costumes, though the game master does not flag them (plan 8R-4):
- * the copies of 2019 and Psyduck in its swimming ring.
+ * the copies of 2019, Psyduck in its swimming ring, and Charmander's line in goggles (2026-11-29:
+ * the stats, types and moves of the plain ones).
  */
 const UNFLAGGED_COSTUMES: ReadonlySet<string> = new Set([
   'VENUSAUR_COPY_2019',
@@ -179,6 +180,9 @@ const UNFLAGGED_COSTUMES: ReadonlySet<string> = new Set([
   'BLASTOISE_COPY_2019',
   'PIKACHU_COPY_2019',
   'PSYDUCK_SWIM_2025',
+  'CHARMANDER_GOGGLES_2026',
+  'CHARMELEON_GOGGLES_2026',
+  'CHARIZARD_GOGGLES_2026',
 ]);
 /**
  * Forms that only change appearance but are not flagged as costumes in the game master: the

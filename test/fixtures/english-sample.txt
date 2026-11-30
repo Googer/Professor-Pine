@@ -1015,6 +1015,9 @@ TEXT: Thunder Shock
 RESOURCE ID: move_name_0206
 TEXT: Spark
 
+RESOURCE ID: move_name_0207
+TEXT: Low Kick
+
 RESOURCE ID: move_name_0209
 TEXT: Ember
 

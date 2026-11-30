@@ -156,17 +156,18 @@ describe('shownBoss', () => {
     expect(shownBoss(newmon, catalogue, bosses)).toEqual({ name: 'Newmon', shiny: false });
   });
 
-  // Mega Chandelure, 2026-10-31: the feed had it, the game master not. What you catch is its species.
+  // As Mega Chandelure on 2026-10-31: the feed had it, the game master not (Mega Sunflora is made
+  // up). What you catch is its species.
   describe('a mega the game master does not have yet', () => {
-    const chandelure = catalogue.byKey('chandelure');
-    if (!chandelure) throw new Error('no Chandelure in the fixture');
-    const cp = catalogue.raidCatchCp(chandelure);
+    const sunflora = catalogue.byKey('sunflora');
+    if (!sunflora) throw new Error('no Sunflora in the fixture');
+    const cp = catalogue.raidCatchCp(sunflora);
     const CATCH = `**Catch CP** ${String(cp.min)}–${String(cp.max)} · ${String(cp.minBoosted)}–${String(cp.maxBoosted)}`;
     const said = (party: RaidParty, extra: Partial<RaidPostView>) =>
       JSON.stringify(renderRaidPost(view(party, { showUnknownMoves: true, ...extra })));
 
     it('says the catch CP of its species, and neither weaknesses nor moves', () => {
-      const raid = setBoss(egg, { tier: T5, boss: { name: 'Mega Chandelure' } }, rules, PARTY_NOW);
+      const raid = setBoss(egg, { tier: T5, boss: { name: 'Mega Sunflora' } }, rules, PARTY_NOW);
       const post = said(raid.party, { now: at('2026-10-13T14:31') });
       expect(post).toContain(CATCH);
       expect(post).not.toContain('Weaknesses');
@@ -174,7 +175,7 @@ describe('shownBoss', () => {
     });
 
     it('says the same of what an egg hatches as', () => {
-      const post = said(egg, { hatchesAs: { name: 'Mega Chandelure', shiny: false } });
+      const post = said(egg, { hatchesAs: { name: 'Mega Sunflora', shiny: false } });
       expect(post).toContain(CATCH);
       expect(post).not.toContain('Weaknesses');
     });

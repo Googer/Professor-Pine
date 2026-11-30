@@ -316,262 +316,6 @@
   }
  },
  {
-  "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_MALAYSIA_01",
-  "data": {
-   "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_MALAYSIA_01",
-   "pokemonExtendedSettings": {
-    "uniqueId": "PIKACHU",
-    "form": "PIKACHU_ANNIVERSARY_2026_MALAYSIA_01",
-    "sizeSettings": {
-     "xxsLowerBound": 0.196,
-     "xsLowerBound": 0.2,
-     "mLowerBound": 0.3,
-     "mUpperBound": 0.5,
-     "xlUpperBound": 0.6,
-     "xxlUpperBound": 0.7
-    },
-    "breadOverrides": [
-     {
-      "breadMode": "BREAD_MODE",
-      "maxEncounterVisualSettings": {
-       "scale": 31,
-       "cameraDistance": 27.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 62
-      },
-      "maxStationVisualSettings": {
-       "scale": 4.22
-      }
-     },
-     {
-      "breadMode": "BREAD_DOUGH_MODE",
-      "averageHeightM": 21,
-      "camera": {
-       "cylinderRadiusM": 1.3,
-       "cylinderHeightM": 1.1
-      },
-      "modelScaleV2": 0.86,
-      "modelHeight": 2.57,
-      "catchOverrideSettings": {
-       "collisionRadiusM": 0.25,
-       "collisionHeadRadiusM": 0.25
-      },
-      "maxEncounterVisualSettings": {
-       "scale": 10.5,
-       "cameraDistance": 32.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 20,
-       "xOffset": 3
-      },
-      "maxBattleTrainerVisualSettings": {
-       "xOffset": -5,
-       "yOffset": -5
-      },
-      "maxStationVisualSettings": {
-       "scale": 1.25
-      }
-     }
-    ]
-   }
-  }
- },
- {
-  "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
-  "data": {
-   "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
-   "pokemonExtendedSettings": {
-    "uniqueId": "PIKACHU",
-    "form": "PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
-    "sizeSettings": {
-     "xxsLowerBound": 0.196,
-     "xsLowerBound": 0.2,
-     "mLowerBound": 0.3,
-     "mUpperBound": 0.5,
-     "xlUpperBound": 0.6,
-     "xxlUpperBound": 0.7
-    },
-    "breadOverrides": [
-     {
-      "breadMode": "BREAD_MODE",
-      "maxEncounterVisualSettings": {
-       "scale": 31,
-       "cameraDistance": 27.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 62
-      },
-      "maxStationVisualSettings": {
-       "scale": 4.22
-      }
-     },
-     {
-      "breadMode": "BREAD_DOUGH_MODE",
-      "averageHeightM": 21,
-      "camera": {
-       "cylinderRadiusM": 1.3,
-       "cylinderHeightM": 1.1
-      },
-      "modelScaleV2": 0.86,
-      "modelHeight": 2.57,
-      "catchOverrideSettings": {
-       "collisionRadiusM": 0.25,
-       "collisionHeadRadiusM": 0.25
-      },
-      "maxEncounterVisualSettings": {
-       "scale": 10.5,
-       "cameraDistance": 32.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 20,
-       "xOffset": 3
-      },
-      "maxBattleTrainerVisualSettings": {
-       "xOffset": -5,
-       "yOffset": -5
-      },
-      "maxStationVisualSettings": {
-       "scale": 1.25
-      }
-     }
-    ]
-   }
-  }
- },
- {
-  "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_SINGAPORE_01",
-  "data": {
-   "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_SINGAPORE_01",
-   "pokemonExtendedSettings": {
-    "uniqueId": "PIKACHU",
-    "form": "PIKACHU_ANNIVERSARY_2026_SINGAPORE_01",
-    "sizeSettings": {
-     "xxsLowerBound": 0.196,
-     "xsLowerBound": 0.2,
-     "mLowerBound": 0.3,
-     "mUpperBound": 0.5,
-     "xlUpperBound": 0.6,
-     "xxlUpperBound": 0.7
-    },
-    "breadOverrides": [
-     {
-      "breadMode": "BREAD_MODE",
-      "maxEncounterVisualSettings": {
-       "scale": 31,
-       "cameraDistance": 27.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 62
-      },
-      "maxStationVisualSettings": {
-       "scale": 4.22
-      }
-     },
-     {
-      "breadMode": "BREAD_DOUGH_MODE",
-      "averageHeightM": 21,
-      "camera": {
-       "cylinderRadiusM": 1.3,
-       "cylinderHeightM": 1.1
-      },
-      "modelScaleV2": 0.86,
-      "modelHeight": 2.57,
-      "catchOverrideSettings": {
-       "collisionRadiusM": 0.25,
-       "collisionHeadRadiusM": 0.25
-      },
-      "maxEncounterVisualSettings": {
-       "scale": 10.5,
-       "cameraDistance": 32.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 20,
-       "xOffset": 3
-      },
-      "maxBattleTrainerVisualSettings": {
-       "xOffset": -5,
-       "yOffset": -5
-      },
-      "maxStationVisualSettings": {
-       "scale": 1.25
-      }
-     }
-    ]
-   }
-  }
- },
- {
-  "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_TAIWAN_01",
-  "data": {
-   "templateId": "EXTENDED_V0025_PIKACHU_ANNIVERSARY_2026_TAIWAN_01",
-   "pokemonExtendedSettings": {
-    "uniqueId": "PIKACHU",
-    "form": "PIKACHU_ANNIVERSARY_2026_TAIWAN_01",
-    "sizeSettings": {
-     "xxsLowerBound": 0.196,
-     "xsLowerBound": 0.2,
-     "mLowerBound": 0.3,
-     "mUpperBound": 0.5,
-     "xlUpperBound": 0.6,
-     "xxlUpperBound": 0.7
-    },
-    "breadOverrides": [
-     {
-      "breadMode": "BREAD_MODE",
-      "maxEncounterVisualSettings": {
-       "scale": 31,
-       "cameraDistance": 27.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 62
-      },
-      "maxStationVisualSettings": {
-       "scale": 4.22
-      }
-     },
-     {
-      "breadMode": "BREAD_DOUGH_MODE",
-      "averageHeightM": 21,
-      "camera": {
-       "cylinderRadiusM": 1.3,
-       "cylinderHeightM": 1.1
-      },
-      "modelScaleV2": 0.86,
-      "modelHeight": 2.57,
-      "catchOverrideSettings": {
-       "collisionRadiusM": 0.25,
-       "collisionHeadRadiusM": 0.25
-      },
-      "maxEncounterVisualSettings": {
-       "scale": 10.5,
-       "cameraDistance": 32.5,
-       "maxReticleSize": 14
-      },
-      "maxBattleVisualSettings": {
-       "scale": 20,
-       "xOffset": 3
-      },
-      "maxBattleTrainerVisualSettings": {
-       "xOffset": -5,
-       "yOffset": -5
-      },
-      "maxStationVisualSettings": {
-       "scale": 1.25
-      }
-     }
-    ]
-   }
-  }
- },
- {
   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU",
   "data": {
    "templateId": "EXTENDED_V0025_POKEMON_PIKACHU",
@@ -705,6 +449,262 @@
    "pokemonExtendedSettings": {
     "uniqueId": "PIKACHU",
     "form": "PIKACHU_ANNIVERSARY_2026",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_MALAYSIA_01",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_MALAYSIA_01",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_ANNIVERSARY_2026_MALAYSIA_01",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_SINGAPORE_01",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_SINGAPORE_01",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_ANNIVERSARY_2026_SINGAPORE_01",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_TAIWAN_01",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_TAIWAN_01",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_ANNIVERSARY_2026_TAIWAN_01",
     "sizeSettings": {
      "xxsLowerBound": 0.196,
      "xsLowerBound": 0.2,
@@ -1537,6 +1537,70 @@
    "pokemonExtendedSettings": {
     "uniqueId": "PIKACHU",
     "form": "PIKACHU_FOSSIL_2026",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_GLASS_HELMET_2026",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_GLASS_HELMET_2026",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_GLASS_HELMET_2026",
     "sizeSettings": {
      "xxsLowerBound": 0.196,
      "xsLowerBound": 0.2,
@@ -3259,6 +3323,70 @@
   }
  },
  {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_HALLOWEEN_2026",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_HORIZONS",
   "data": {
    "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_HORIZONS",
@@ -3457,6 +3585,70 @@
    "pokemonExtendedSettings": {
     "uniqueId": "PIKACHU",
     "form": "PIKACHU_KURTA",
+    "sizeSettings": {
+     "xxsLowerBound": 0.196,
+     "xsLowerBound": 0.2,
+     "mLowerBound": 0.3,
+     "mUpperBound": 0.5,
+     "xlUpperBound": 0.6,
+     "xxlUpperBound": 0.7
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 31,
+       "cameraDistance": 27.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 62
+      },
+      "maxStationVisualSettings": {
+       "scale": 4.22
+      }
+     },
+     {
+      "breadMode": "BREAD_DOUGH_MODE",
+      "averageHeightM": 21,
+      "camera": {
+       "cylinderRadiusM": 1.3,
+       "cylinderHeightM": 1.1
+      },
+      "modelScaleV2": 0.86,
+      "modelHeight": 2.57,
+      "catchOverrideSettings": {
+       "collisionRadiusM": 0.25,
+       "collisionHeadRadiusM": 0.25
+      },
+      "maxEncounterVisualSettings": {
+       "scale": 10.5,
+       "cameraDistance": 32.5,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 20,
+       "xOffset": 3
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -5,
+       "yOffset": -5
+      },
+      "maxStationVisualSettings": {
+       "scale": 1.25
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_K_2026_A_01",
+  "data": {
+   "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_K_2026_A_01",
+   "pokemonExtendedSettings": {
+    "uniqueId": "PIKACHU",
+    "form": "PIKACHU_K_2026_A_01",
     "sizeSettings": {
      "xxsLowerBound": 0.196,
      "xsLowerBound": 0.2,
@@ -5102,6 +5294,87 @@
   }
  },
  {
+  "templateId": "EXTENDED_V0808_POKEMON_MELTAN",
+  "data": {
+   "templateId": "EXTENDED_V0808_POKEMON_MELTAN",
+   "pokemonExtendedSettings": {
+    "uniqueId": "MELTAN",
+    "sizeSettings": {
+     "xxsLowerBound": 0.098,
+     "xsLowerBound": 0.1,
+     "mLowerBound": 0.15,
+     "mUpperBound": 0.25,
+     "xlUpperBound": 0.3,
+     "xxlUpperBound": 0.35
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 52,
+       "cameraDistance": 28,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 104
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -8,
+       "yOffset": -2.5
+      },
+      "maxStationVisualSettings": {
+       "scale": 8
+      },
+      "maxPowerspotTopperVisualSettings": {
+       "scale": 1.1
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "templateId": "EXTENDED_V0808_POKEMON_MELTAN_NORMAL",
+  "data": {
+   "templateId": "EXTENDED_V0808_POKEMON_MELTAN_NORMAL",
+   "pokemonExtendedSettings": {
+    "uniqueId": "MELTAN",
+    "form": "MELTAN_NORMAL",
+    "sizeSettings": {
+     "xxsLowerBound": 0.098,
+     "xsLowerBound": 0.1,
+     "mLowerBound": 0.15,
+     "mUpperBound": 0.25,
+     "xlUpperBound": 0.3,
+     "xxlUpperBound": 0.35
+    },
+    "breadOverrides": [
+     {
+      "breadMode": "BREAD_MODE",
+      "maxEncounterVisualSettings": {
+       "scale": 52,
+       "cameraDistance": 28,
+       "maxReticleSize": 14
+      },
+      "maxBattleVisualSettings": {
+       "scale": 104
+      },
+      "maxBattleTrainerVisualSettings": {
+       "xOffset": -8,
+       "yOffset": -2.5
+      },
+      "maxStationVisualSettings": {
+       "scale": 8
+      },
+      "maxPowerspotTopperVisualSettings": {
+       "scale": 1.1
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
   "templateId": "EXTENDED_V0890_POKEMON_ETERNATUS_ETERNAMAX",
   "data": {
    "templateId": "EXTENDED_V0890_POKEMON_ETERNATUS_ETERNAMAX",
@@ -5179,6 +5452,9 @@
      {
       "form": "CHARIZARD_COPY_2019",
       "assetBundleSuffix": "pm0006_00_pgo_copy2019"
+     },
+     {
+      "form": "CHARIZARD_GOGGLES_2026"
      }
     ]
    }
@@ -5495,6 +5771,18 @@
      },
      {
       "form": "PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01",
+      "isCostume": true
+     },
+     {
+      "form": "PIKACHU_K_2026_A_01",
+      "isCostume": true
+     },
+     {
+      "form": "PIKACHU_GLASS_HELMET_2026",
+      "isCostume": true
+     },
+     {
+      "form": "PIKACHU_HALLOWEEN_2026",
       "isCostume": true
      }
     ]
@@ -6227,23 +6515,23 @@
     "xpRewardV2Thresholds": [
      {
       "source": "RAID",
-      "threshold": 10000
+      "threshold": 1000000
      },
      {
       "source": "MAX_BATTLE",
-      "threshold": 15000
+      "threshold": 1000000
      },
      {
       "source": "UNLOCK_MAX_MOVE",
-      "threshold": 8000
+      "threshold": 1000000
      },
      {
       "source": "CATCH_POKEMON",
-      "threshold": 30000
+      "threshold": 1000000
      },
      {
       "source": "HATCH_EGG",
-      "threshold": 10000
+      "threshold": 1000000
      },
      {
       "source": "FRIENDSHIP_MILESTONE",
@@ -6251,23 +6539,23 @@
      },
      {
       "source": "QUEST_PAGE",
-      "threshold": 5000
+      "threshold": 1000000
      },
      {
       "source": "QUEST_STAMPS",
-      "threshold": 3000
+      "threshold": 1000000
      },
      {
       "source": "COMPLETE_ROUTE",
-      "threshold": 8000
+      "threshold": 1000000
      },
      {
       "source": "FORT_SEARCH",
-      "threshold": 6000
+      "threshold": 1000000
      },
      {
       "source": "EVENT_PASS",
-      "threshold": 10000
+      "threshold": 1000000
      }
     ],
     "nextLevelPreviewIntervalS": 2592000,
@@ -7517,6 +7805,173 @@
     "eliteCinematicMove": [
      "BLAST_BURN",
      "FLAMETHROWER"
+    ],
+    "buddyWalkedMegaEnergyAwards": [
+     {
+      "megaPokemonId": "CHARIZARD",
+      "megaEnergyAwardAmount": 15,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+     },
+     {
+      "megaPokemonId": "CHARIZARD",
+      "megaEnergyAwardAmount": 15,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+     }
+    ],
+    "disableTransferToPokemonHome": true,
+    "useIrisFlyingPlacement": true,
+    "irisPhotoEmote1": "PhysicalAttack",
+    "ibfc": {},
+    "breadTierGroup": "GROUP_1"
+   }
+  }
+ },
+ {
+  "templateId": "V0006_POKEMON_CHARIZARD_GOGGLES_2026",
+  "data": {
+   "templateId": "V0006_POKEMON_CHARIZARD_GOGGLES_2026",
+   "pokemonSettings": {
+    "pokemonId": "CHARIZARD",
+    "modelScale": 0.81,
+    "type": "POKEMON_TYPE_FIRE",
+    "type2": "POKEMON_TYPE_FLYING",
+    "camera": {
+     "diskRadiusM": 1.215,
+     "cylinderRadiusM": 1.25,
+     "cylinderHeightM": 1.5,
+     "cylinderGroundM": 0.5,
+     "shoulderModeScale": 0.5
+    },
+    "encounter": {
+     "collisionRadiusM": 0.405,
+     "collisionHeightM": 1.0125,
+     "collisionHeadRadiusM": 0.2025,
+     "movementType": "MOVEMENT_FLYING",
+     "movementTimerS": 11,
+     "jumpTimeS": 1,
+     "attackTimerS": 4,
+     "bonusCandyCaptureReward": 7,
+     "bonusStardustCaptureReward": 400,
+     "attackProbability": 0.2,
+     "dodgeProbability": 0.15,
+     "dodgeDurationS": 0.7,
+     "dodgeDistance": 1,
+     "cameraDistance": 5,
+     "minPokemonActionFrequencyS": 0.2,
+     "maxPokemonActionFrequencyS": 1.6,
+     "bonusXlCandyCaptureReward": 2,
+     "shadowBaseCaptureRate": 0.05,
+     "shadowAttackProbability": 0.7,
+     "shadowDodgeProbability": 0.2
+    },
+    "stats": {
+     "baseStamina": 186,
+     "baseAttack": 223,
+     "baseDefense": 173
+    },
+    "quickMoves": [
+     "FIRE_SPIN_FAST",
+     "AIR_SLASH_FAST"
+    ],
+    "cinematicMoves": [
+     "FIRE_BLAST",
+     "DRAGON_CLAW",
+     "OVERHEAT",
+     "AIR_CUTTER"
+    ],
+    "animationTime": [
+     2.2,
+     0.6667,
+     1.6667,
+     0.8667,
+     6.666667,
+     2,
+     1.6,
+     2
+    ],
+    "evolutionPips": 1,
+    "pokedexHeightM": 1.7,
+    "pokedexWeightKg": 90.5,
+    "parentPokemonId": "CHARMELEON",
+    "heightStdDev": 0.2125,
+    "weightStdDev": 11.3125,
+    "familyId": "FAMILY_CHARMANDER",
+    "kmBuddyDistance": 3,
+    "buddySize": "BUDDY_BIG",
+    "modelHeight": 1.91,
+    "evolutionBranch": [
+     {
+      "temporaryEvolution": "TEMP_EVOLUTION_MEGA_X",
+      "temporaryEvolutionEnergyCost": 200,
+      "temporaryEvolutionEnergyCostSubsequent": 40
+     },
+     {
+      "temporaryEvolution": "TEMP_EVOLUTION_MEGA_Y",
+      "temporaryEvolutionEnergyCost": 200,
+      "temporaryEvolutionEnergyCostSubsequent": 40
+     }
+    ],
+    "modelScaleV2": 1.1,
+    "form": "CHARIZARD_GOGGLES_2026",
+    "buddyOffsetMale": [
+     1.8,
+     -11.4,
+     36.04
+    ],
+    "buddyOffsetFemale": [
+     1.9,
+     -11.4,
+     36.04
+    ],
+    "buddyScale": 19,
+    "thirdMove": {
+     "stardustToUnlock": 10000,
+     "candyToUnlock": 25
+    },
+    "isTransferable": true,
+    "isDeployable": true,
+    "isTradable": true,
+    "shadow": {
+     "purificationStardustNeeded": 3000,
+     "purificationCandyNeeded": 3,
+     "purifiedChargeMove": "RETURN",
+     "shadowChargeMove": "FRUSTRATION"
+    },
+    "buddyGroupNumber": 3,
+    "eliteQuickMove": [
+     "EMBER_FAST",
+     "WING_ATTACK_FAST",
+     "DRAGON_BREATH_FAST"
+    ],
+    "eliteCinematicMove": [
+     "BLAST_BURN",
+     "FLAMETHROWER"
+    ],
+    "tempEvoOverrides": [
+     {
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_X",
+      "stats": {
+       "baseStamina": 186,
+       "baseAttack": 273,
+       "baseDefense": 213
+      },
+      "averageHeightM": 1.7,
+      "averageWeightKg": 110.5,
+      "typeOverride1": "POKEMON_TYPE_FIRE",
+      "typeOverride2": "POKEMON_TYPE_DRAGON"
+     },
+     {
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_Y",
+      "stats": {
+       "baseStamina": 186,
+       "baseAttack": 319,
+       "baseDefense": 212
+      },
+      "averageHeightM": 1.7,
+      "averageWeightKg": 100.5,
+      "typeOverride1": "POKEMON_TYPE_FIRE",
+      "typeOverride2": "POKEMON_TYPE_FLYING"
+     }
     ],
     "buddyWalkedMegaEnergyAwards": [
      {
@@ -10344,6 +10799,120 @@
   }
  },
  {
+  "templateId": "V0025_POKEMON_PIKACHU_GLASS_HELMET_2026",
+  "data": {
+   "templateId": "V0025_POKEMON_PIKACHU_GLASS_HELMET_2026",
+   "pokemonSettings": {
+    "pokemonId": "PIKACHU",
+    "modelScale": 1.48,
+    "type": "POKEMON_TYPE_ELECTRIC",
+    "camera": {
+     "diskRadiusM": 0.555,
+     "cylinderRadiusM": 0.37,
+     "cylinderHeightM": 0.5,
+     "shoulderModeScale": 0.5
+    },
+    "encounter": {
+     "collisionRadiusM": 0.16,
+     "collisionHeightM": 0.16,
+     "collisionHeadRadiusM": 0.13,
+     "movementType": "MOVEMENT_JUMP",
+     "movementTimerS": 10,
+     "jumpTimeS": 1,
+     "attackTimerS": 29,
+     "attackProbability": 0.1,
+     "dodgeProbability": 0.15,
+     "dodgeDurationS": 1,
+     "dodgeDistance": 1,
+     "cameraDistance": 2.775,
+     "minPokemonActionFrequencyS": 0.2,
+     "maxPokemonActionFrequencyS": 1.6
+    },
+    "stats": {
+     "baseStamina": 111,
+     "baseAttack": 112,
+     "baseDefense": 96
+    },
+    "quickMoves": [
+     "THUNDER_SHOCK_FAST",
+     "QUICK_ATTACK_FAST"
+    ],
+    "cinematicMoves": [
+     "DISCHARGE",
+     "THUNDERBOLT",
+     "WILD_CHARGE"
+    ],
+    "animationTime": [
+     1.8333,
+     0.6667,
+     1.6,
+     1.5667,
+     0,
+     1.8,
+     1.1333,
+     1.066667
+    ],
+    "evolutionIds": [
+     "RAICHU"
+    ],
+    "evolutionPips": 1,
+    "pokedexHeightM": 0.4,
+    "pokedexWeightKg": 6,
+    "parentPokemonId": "PICHU",
+    "heightStdDev": 0.05,
+    "weightStdDev": 0.75,
+    "familyId": "FAMILY_PIKACHU",
+    "candyToEvolve": 50,
+    "kmBuddyDistance": 1,
+    "buddySize": "BUDDY_SHOULDER",
+    "modelHeight": 0.4,
+    "modelScaleV2": 1.1,
+    "form": "PIKACHU_GLASS_HELMET_2026",
+    "buddyOffsetMale": [
+     0,
+     0,
+     0
+    ],
+    "buddyOffsetFemale": [
+     0,
+     0,
+     0
+    ],
+    "buddyScale": 11,
+    "thirdMove": {
+     "stardustToUnlock": 10000,
+     "candyToUnlock": 25
+    },
+    "isTransferable": true,
+    "isDeployable": true,
+    "isTradable": true,
+    "buddyGroupNumber": 1,
+    "eliteQuickMove": [
+     "PRESENT_FAST"
+    ],
+    "eliteCinematicMove": [
+     "SURF",
+     "THUNDER"
+    ],
+    "buddyWalkedMegaEnergyAwards": [
+     {
+      "megaPokemonId": "RAICHU",
+      "megaEnergyAwardAmount": 5,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+     },
+     {
+      "megaPokemonId": "RAICHU",
+      "megaEnergyAwardAmount": 5,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+     }
+    ],
+    "disableTransferToPokemonHome": true,
+    "ibfc": {},
+    "breadTierGroup": "GROUP_1"
+   }
+  }
+ },
+ {
   "templateId": "V0025_POKEMON_PIKACHU_GOFEST_2022",
   "data": {
    "templateId": "V0025_POKEMON_PIKACHU_GOFEST_2022",
@@ -13119,6 +13688,120 @@
   }
  },
  {
+  "templateId": "V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
+  "data": {
+   "templateId": "V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
+   "pokemonSettings": {
+    "pokemonId": "PIKACHU",
+    "modelScale": 1.48,
+    "type": "POKEMON_TYPE_ELECTRIC",
+    "camera": {
+     "diskRadiusM": 0.555,
+     "cylinderRadiusM": 0.37,
+     "cylinderHeightM": 0.5,
+     "shoulderModeScale": 0.5
+    },
+    "encounter": {
+     "collisionRadiusM": 0.16,
+     "collisionHeightM": 0.16,
+     "collisionHeadRadiusM": 0.13,
+     "movementType": "MOVEMENT_JUMP",
+     "movementTimerS": 10,
+     "jumpTimeS": 1,
+     "attackTimerS": 29,
+     "attackProbability": 0.1,
+     "dodgeProbability": 0.15,
+     "dodgeDurationS": 1,
+     "dodgeDistance": 1,
+     "cameraDistance": 2.775,
+     "minPokemonActionFrequencyS": 0.2,
+     "maxPokemonActionFrequencyS": 1.6
+    },
+    "stats": {
+     "baseStamina": 111,
+     "baseAttack": 112,
+     "baseDefense": 96
+    },
+    "quickMoves": [
+     "THUNDER_SHOCK_FAST",
+     "QUICK_ATTACK_FAST"
+    ],
+    "cinematicMoves": [
+     "DISCHARGE",
+     "THUNDERBOLT",
+     "WILD_CHARGE"
+    ],
+    "animationTime": [
+     1.8333,
+     0.6667,
+     1.6,
+     1.5667,
+     0,
+     1.8,
+     1.1333,
+     1.066667
+    ],
+    "evolutionIds": [
+     "RAICHU"
+    ],
+    "evolutionPips": 1,
+    "pokedexHeightM": 0.4,
+    "pokedexWeightKg": 6,
+    "parentPokemonId": "PICHU",
+    "heightStdDev": 0.05,
+    "weightStdDev": 0.75,
+    "familyId": "FAMILY_PIKACHU",
+    "candyToEvolve": 50,
+    "kmBuddyDistance": 1,
+    "buddySize": "BUDDY_SHOULDER",
+    "modelHeight": 0.4,
+    "modelScaleV2": 1.1,
+    "form": "PIKACHU_HALLOWEEN_2026",
+    "buddyOffsetMale": [
+     0,
+     0,
+     0
+    ],
+    "buddyOffsetFemale": [
+     0,
+     0,
+     0
+    ],
+    "buddyScale": 11,
+    "thirdMove": {
+     "stardustToUnlock": 10000,
+     "candyToUnlock": 25
+    },
+    "isTransferable": true,
+    "isDeployable": true,
+    "isTradable": true,
+    "buddyGroupNumber": 1,
+    "eliteQuickMove": [
+     "PRESENT_FAST"
+    ],
+    "eliteCinematicMove": [
+     "SURF",
+     "THUNDER"
+    ],
+    "buddyWalkedMegaEnergyAwards": [
+     {
+      "megaPokemonId": "RAICHU",
+      "megaEnergyAwardAmount": 5,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+     },
+     {
+      "megaPokemonId": "RAICHU",
+      "megaEnergyAwardAmount": 5,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+     }
+    ],
+    "disableTransferToPokemonHome": true,
+    "ibfc": {},
+    "breadTierGroup": "GROUP_1"
+   }
+  }
+ },
+ {
   "templateId": "V0025_POKEMON_PIKACHU_HORIZONS",
   "data": {
    "templateId": "V0025_POKEMON_PIKACHU_HORIZONS",
@@ -13497,6 +14180,116 @@
     "modelHeight": 0.4,
     "modelScaleV2": 1.1,
     "form": "PIKACHU_KURTA",
+    "buddyOffsetMale": [
+     0,
+     0,
+     0
+    ],
+    "buddyOffsetFemale": [
+     0,
+     0,
+     0
+    ],
+    "buddyScale": 11,
+    "thirdMove": {
+     "stardustToUnlock": 10000,
+     "candyToUnlock": 25
+    },
+    "isTransferable": true,
+    "isDeployable": true,
+    "isTradable": true,
+    "buddyGroupNumber": 1,
+    "eliteQuickMove": [
+     "PRESENT_FAST"
+    ],
+    "eliteCinematicMove": [
+     "SURF",
+     "THUNDER"
+    ],
+    "buddyWalkedMegaEnergyAwards": [
+     {
+      "megaPokemonId": "RAICHU",
+      "megaEnergyAwardAmount": 5,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+     },
+     {
+      "megaPokemonId": "RAICHU",
+      "megaEnergyAwardAmount": 5,
+      "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+     }
+    ],
+    "disableTransferToPokemonHome": true,
+    "ibfc": {},
+    "breadTierGroup": "GROUP_1"
+   }
+  }
+ },
+ {
+  "templateId": "V0025_POKEMON_PIKACHU_K_2026_A_01",
+  "data": {
+   "templateId": "V0025_POKEMON_PIKACHU_K_2026_A_01",
+   "pokemonSettings": {
+    "pokemonId": "PIKACHU",
+    "modelScale": 1.48,
+    "type": "POKEMON_TYPE_ELECTRIC",
+    "camera": {
+     "diskRadiusM": 0.555,
+     "cylinderRadiusM": 0.37,
+     "cylinderHeightM": 0.5,
+     "shoulderModeScale": 0.5
+    },
+    "encounter": {
+     "collisionRadiusM": 0.16,
+     "collisionHeightM": 0.16,
+     "collisionHeadRadiusM": 0.13,
+     "movementType": "MOVEMENT_JUMP",
+     "movementTimerS": 10,
+     "jumpTimeS": 1,
+     "attackTimerS": 29,
+     "attackProbability": 0.1,
+     "dodgeProbability": 0.15,
+     "dodgeDurationS": 1,
+     "dodgeDistance": 1,
+     "cameraDistance": 2.775,
+     "minPokemonActionFrequencyS": 0.2,
+     "maxPokemonActionFrequencyS": 1.6
+    },
+    "stats": {
+     "baseStamina": 111,
+     "baseAttack": 112,
+     "baseDefense": 96
+    },
+    "quickMoves": [
+     "THUNDER_SHOCK_FAST",
+     "QUICK_ATTACK_FAST"
+    ],
+    "cinematicMoves": [
+     "DISCHARGE",
+     "THUNDERBOLT",
+     "WILD_CHARGE"
+    ],
+    "animationTime": [
+     1.8333,
+     0.6667,
+     1.6,
+     1.5667,
+     0,
+     1.8,
+     1.1333,
+     1.066667
+    ],
+    "evolutionPips": 1,
+    "pokedexHeightM": 0.4,
+    "pokedexWeightKg": 6,
+    "parentPokemonId": "PICHU",
+    "heightStdDev": 0.05,
+    "weightStdDev": 0.75,
+    "familyId": "FAMILY_PIKACHU",
+    "kmBuddyDistance": 1,
+    "buddySize": "BUDDY_SHOULDER",
+    "modelHeight": 0.4,
+    "modelScaleV2": 1.1,
+    "form": "PIKACHU_K_2026_A_01",
     "buddyOffsetMale": [
      0,
      0,
@@ -18524,7 +19317,8 @@
        "cylinderHeightM": 2.4
       },
       "modelScaleV2": 0.86,
-      "modelHeight": 2.3
+      "modelHeight": 2.3,
+      "specialMove": "TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO"
      },
      {
       "tempEvoId": "TEMP_EVOLUTION_MEGA_Y",
@@ -18541,7 +19335,8 @@
        "cylinderHeightM": 2
       },
       "modelScaleV2": 1.2,
-      "modelHeight": 1.7
+      "modelHeight": 1.7,
+      "specialMove": "TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO"
      }
     ],
     "buddyWalkedMegaEnergyAwards": [
@@ -18810,7 +19605,8 @@
        "cylinderHeightM": 2.4
       },
       "modelScaleV2": 0.86,
-      "modelHeight": 2.3
+      "modelHeight": 2.3,
+      "specialMove": "TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO"
      },
      {
       "tempEvoId": "TEMP_EVOLUTION_MEGA_Y",
@@ -18827,7 +19623,8 @@
        "cylinderHeightM": 2
       },
       "modelScaleV2": 1.2,
-      "modelHeight": 1.7
+      "modelHeight": 1.7,
+      "specialMove": "TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO"
      }
     ],
     "buddyWalkedMegaEnergyAwards": [
@@ -21461,6 +22258,27 @@
   }
  },
  {
+  "templateId": "V0207_MOVE_LOW_KICK_FAST",
+  "data": {
+   "templateId": "V0207_MOVE_LOW_KICK_FAST",
+   "moveSettings": {
+    "movementId": "LOW_KICK_FAST",
+    "animationId": 4,
+    "pokemonType": "POKEMON_TYPE_FIGHTING",
+    "power": 5,
+    "accuracyChance": 1,
+    "staminaLossScalar": 0.01,
+    "trainerLevelMin": 1,
+    "trainerLevelMax": 100,
+    "vfxName": "low_kick_fast",
+    "durationMs": 500,
+    "damageWindowStartMs": 200,
+    "damageWindowEndMs": 500,
+    "energyDelta": 5
+   }
+  }
+ },
+ {
   "templateId": "V0209_MOVE_EMBER_FAST",
   "data": {
    "templateId": "V0209_MOVE_EMBER_FAST",
@@ -22538,7 +23356,7 @@
     "movementId": "PSYCHO_BOOST",
     "animationId": 5,
     "pokemonType": "POKEMON_TYPE_PSYCHIC",
-    "power": 70,
+    "power": 130,
     "accuracyChance": 1,
     "staminaLossScalar": 0.01,
     "trainerLevelMin": 1,
@@ -22547,7 +23365,7 @@
     "durationMs": 4000,
     "damageWindowStartMs": 3500,
     "damageWindowEndMs": 4000,
-    "energyDelta": -50
+    "energyDelta": -33
    }
   }
  },
@@ -24202,7 +25020,8 @@
     },
     "quickMoves": [
      "ZEN_HEADBUTT_FAST",
-     "COUNTER_FAST"
+     "COUNTER_FAST",
+     "LOW_KICK_FAST"
     ],
     "cinematicMoves": [
      "PSYCHO_BOOST",
@@ -24499,7 +25318,7 @@
   "data": {
    "templateId": "V0482_MOVE_DYNAMAX_CANNON",
    "moveSettings": {
-    "movementId": 482,
+    "movementId": "DYNAMAX_CANNON",
     "animationId": 5,
     "pokemonType": "POKEMON_TYPE_DRAGON",
     "power": 215,
@@ -24842,7 +25661,7 @@
   "data": {
    "templateId": "V0497_MOVE_PLASMA_FISTS",
    "moveSettings": {
-    "movementId": 497,
+    "movementId": "PLASMA_FISTS",
     "animationId": 5,
     "pokemonType": "POKEMON_TYPE_ELECTRIC",
     "power": 135,
@@ -26150,7 +26969,8 @@
      "THUNDER_PUNCH",
      "DISCHARGE",
      "WILD_CHARGE",
-     497
+     "PLASMA_FISTS",
+     "DYNAMIC_PUNCH"
     ],
     "pokemonClass": "POKEMON_CLASS_MYTHIC",
     "pokedexHeightM": 1.5,
@@ -26225,7 +27045,8 @@
      "THUNDER_PUNCH",
      "DISCHARGE",
      "WILD_CHARGE",
-     497
+     "PLASMA_FISTS",
+     "DYNAMIC_PUNCH"
     ],
     "pokemonClass": "POKEMON_CLASS_MYTHIC",
     "pokedexHeightM": 1.5,
@@ -26526,7 +27347,7 @@
     },
     "buddyGroupNumber": 3,
     "eliteCinematicMove": [
-     482
+     "DYNAMAX_CANNON"
     ],
     "disableTransferToPokemonHome": true,
     "raidBossDistanceOffset": 12,
@@ -26602,7 +27423,7 @@
     },
     "buddyGroupNumber": 3,
     "eliteCinematicMove": [
-     482
+     "DYNAMAX_CANNON"
     ],
     "disableTransferToPokemonHome": true,
     "ibfc": {},
@@ -26683,7 +27504,7 @@
     },
     "buddyGroupNumber": 6,
     "eliteCinematicMove": [
-     482
+     "DYNAMAX_CANNON"
     ],
     "disableTransferToPokemonHome": true,
     "raidBossDistanceOffset": 12,

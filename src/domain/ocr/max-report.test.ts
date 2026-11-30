@@ -180,16 +180,16 @@ describe('maxScreenshotReport', () => {
     expect(sixHeads.doubts).toContain('heads-form-conflict');
   });
 
-  // Matt, 2026-10-24 (the Lake Trio day): Pokebattler listed Azelf at 5★ before the game master
-  // listed it among the Dynamax bosses, and the screen read "Azelf" found no boss.
+  // Matt, 2026-10-24 (the Lake Trio day): Pokebattler listed Cresselia at 5★ before the game master
+  // listed it among the Dynamax bosses, and the screen read "Cresselia" found no boss.
   it('finds a listed boss the game master does not have as a max boss yet', () => {
-    const withAzelf = maxBossesAt(
+    const withCresselia = maxBossesAt(
       FEED,
       [
         {
           id: 2,
           action: 'add',
-          pokemonId: 'AZELF',
+          pokemonId: 'CRESSELIA',
           form: null,
           tier: 'D5',
           shiny: false,
@@ -201,22 +201,22 @@ describe('maxScreenshotReport', () => {
       catalogue,
       MAX_FEED_READ_AT,
     );
-    const azelf = pokemon.exact('Azelf');
-    expect(azelf && catalogue.canDynamax(azelf)).toBe(false);
+    const cresselia = pokemon.exact('Cresselia');
+    expect(cresselia && catalogue.canDynamax(cresselia)).toBe(false);
     const report = maxScreenshotReport(
-      screen({ max: { species: 'Azelf' }, heads: 5 }),
-      context(THURSDAY, THURSDAY, { bosses: withAzelf }),
+      screen({ max: { species: 'Cresselia' }, heads: 5 }),
+      context(THURSDAY, THURSDAY, { bosses: withCresselia }),
     );
     expect(report).toMatchObject({
-      boss: { ref: { key: 'azelf' }, listed: true },
+      boss: { ref: { key: 'cresselia' }, listed: true },
       tier: 'D5',
       tierFrom: 'list',
     });
     // Off the list it is still no boss: the game does not let it battle so.
     const unlisted = maxScreenshotReport(
-      screen({ max: { species: 'Azelf' }, heads: 5 }),
+      screen({ max: { species: 'Cresselia' }, heads: 5 }),
       context(THURSDAY, THURSDAY, {
-        bosses: withAzelf.filter((boss) => boss.entry?.key !== 'azelf'),
+        bosses: withCresselia.filter((boss) => boss.entry?.key !== 'cresselia'),
       }),
     );
     expect(unlisted.boss).toBeNull();
@@ -328,7 +328,7 @@ describe('maxScreenshotReport', () => {
     // in the morning too, but the event's bosses replace them at its start (Q-B).
     const day = {
       kind: 'max-battle' as const,
-      name: 'Dynamax Uxie, Mesprit and Azelf Max Battle Day',
+      name: 'Dynamax Uxie, Mesprit and Cresselia Max Battle Day',
       start: at('2026-10-24T14:00'),
       end: at('2026-10-24T17:00'),
       short: true,

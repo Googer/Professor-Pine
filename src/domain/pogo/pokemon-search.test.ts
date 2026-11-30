@@ -198,9 +198,10 @@ describe('PokemonSearch: the order of hits', () => {
       'starly:beginning',
       'staryu:beginning',
       'staravia:beginning',
-      'staraptor:beginning',
       'starmie:beginning',
+      'staraptor:beginning',
       'starmie_mega:beginning',
+      'staraptor_mega:beginning',
       'furfrou_star:word',
     ]);
     expect(hits('mew').slice(0, 2)).toEqual(['mew:exact', 'mewtwo:beginning']);

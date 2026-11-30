@@ -7,7 +7,7 @@ const catalogue = catalogueFixture();
 
 describe('a mega the game data does not have', () => {
   it('is read from a name over a species without that mega', () => {
-    expect(catalogue.unlistedMega('Mega Chandelure')?.pokebattlerId).toBe('CHANDELURE_MEGA');
+    expect(catalogue.unlistedMega('Mega Sunflora')?.pokebattlerId).toBe('SUNFLORA_MEGA');
   });
 
   it('is not one the game data has, nor a name that leaves out which of two', () => {
@@ -177,7 +177,7 @@ describe('PokemonCatalogue: lookups', () => {
     );
     expect(catalogue.byGameMasterId('LATIAS', 'LATIAS_S')?.key).toBe('latias');
     // A costume newer than the game master.
-    expect(catalogue.byGameMasterId('PIKACHU', 'PIKACHU_GLASS_HELMET_2026')).toBeUndefined();
+    expect(catalogue.byGameMasterId('PIKACHU', 'PIKACHU_GLASS_HELMET_2099')).toBeUndefined();
     // A form id that belongs to another species.
     expect(catalogue.byGameMasterId('PIKACHU', 'RATTATA_ALOLA')).toBeUndefined();
     expect(catalogue.byGameMasterId('PIKACHU', 'CORSOLA_SPRING_2026')).toBeUndefined();

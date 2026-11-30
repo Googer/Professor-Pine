@@ -756,7 +756,7 @@ describe('parseRaidBossFeed: costumes do not borrow the stats of another form', 
 
   it('still takes Astronaut Pikachu for Pikachu', () => {
     expect(
-      resolvedKeys([raid('Astronaut Pikachu', '1-Star Raids', 'pm25.fGLASS_HELMET_2026.icon.png')]),
+      resolvedKeys([raid('Astronaut Pikachu', '1-Star Raids', 'pm25.fGLASS_HELMET_2099.icon.png')]),
     ).toEqual(['pikachu']);
   });
 
@@ -800,8 +800,8 @@ describe('parseRaidBossFeed: a picture that names no form', () => {
     expect(parse(entries).bosses[0]).toMatchObject({ pokemonId: 'MEGA_NEWMON', form: null });
     expect(resolvedKeys(entries)).toEqual(['~mega_newmon (unknown)']);
     expect(
-      resolvedKeys([raid('Mega Newmon', 'Super Mega Raids', 'pm25.fGLASS_HELMET_2026.icon.png')]),
-    ).toEqual(['~pikachu_glass_helmet_2026 (unknown)']);
+      resolvedKeys([raid('Mega Newmon', 'Super Mega Raids', 'pm25.fGLASS_HELMET_2099.icon.png')]),
+    ).toEqual(['~pikachu_glass_helmet_2099 (unknown)']);
   });
 
   it('trusts a mega or primal form in a mega raid, known or not', () => {
