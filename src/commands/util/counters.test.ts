@@ -1201,11 +1201,12 @@ describe('/counters: max battles', () => {
   });
 });
 
-// The Mega Chandelure event, 2026-10-31: the feed had the boss, Pokebattler too, the game master not.
+// As at the Mega Chandelure event, 2026-10-31: the feed had the boss, Pokebattler too, the game
+// master not. Mega Sunflora is made up, so no later game master has it.
 describe('/counters: a mega newer than the game data', () => {
   const inPost = (postId: string) => ({ channelId: postId, thread: { parentId: WEST_FORUM } });
-  const PICTURE = 'https://example.test/mega-chandelure.png';
-  /** The raid boss list with Mega Chandelure, held by its name as the feed gave it. */
+  const PICTURE = 'https://example.test/mega-sunflora.png';
+  /** The raid boss list with Mega Sunflora, held by its name as the feed gave it. */
   const listed = () => {
     const list = raidBossesFixture();
     const bosses = list.bosses();
@@ -1213,12 +1214,12 @@ describe('/counters: a mega newer than the game data', () => {
       bosses: () => [
         ...bosses,
         {
-          pokemonId: 'CHANDELURE',
+          pokemonId: 'SUNFLORA',
           form: null,
-          key: '~chandelure_mega',
+          key: '~sunflora_mega',
           tier: { level: 'Mega' as const, shadow: false },
           shiny: false,
-          name: 'Mega Chandelure',
+          name: 'Mega Sunflora',
           entry: undefined,
           source: 'feed' as const,
           autoset: false,
@@ -1231,37 +1232,37 @@ describe('/counters: a mega newer than the game data', () => {
   it('asks Pokebattler about the boss a raid’s post holds by name', async () => {
     const raid = await reportedRaid({
       tier: { level: 'Mega', shadow: false },
-      boss: { name: 'Mega Chandelure' },
+      boss: { name: 'Mega Sunflora' },
     });
     const made = setup({ parties: raid.store, regions: raid.regions, raidBosses: listed() });
     const used = await made.run({}, inPost(raid.postId));
     expect(made.pokebattler.asked).toHaveLength(1);
     expect(made.pokebattler.asked[0]).toMatchObject({
-      boss: 'CHANDELURE_MEGA',
+      boss: 'SUNFLORA_MEGA',
       raidLevel: 'RAID_LEVEL_MEGA',
     });
-    expect(partsOf(used).head).toContain('Mega Chandelure');
+    expect(partsOf(used).head).toContain('Mega Sunflora');
     expect(thumbnailOf(answerOf(used))).toBe(PICTURE);
   });
 
   it('takes the name typed, in the tier the list gives it', async () => {
     const made = setup({ raidBosses: listed() });
-    await made.run({ boss: 'mega chandelure' });
+    await made.run({ boss: 'mega sunflora' });
     expect(made.pokebattler.asked[0]).toMatchObject({
-      boss: 'CHANDELURE_MEGA',
+      boss: 'SUNFLORA_MEGA',
       raidLevel: 'RAID_LEVEL_MEGA',
     });
   });
 
   it('asks for a tier when the list does not have it, as for any boss', async () => {
     const made = setup();
-    expect(told(await made.run({ boss: 'Mega Chandelure' }))).toBe(
-      'Mega Chandelure is not a raid or max battle boss now. Say which tier to simulate with `tier`.',
+    expect(told(await made.run({ boss: 'Mega Sunflora' }))).toBe(
+      'Mega Sunflora is not a raid or max battle boss now. Say which tier to simulate with `tier`.',
     );
     expect(made.pokebattler.asked).toEqual([]);
-    await made.run({ boss: 'Mega Chandelure', tier: 'MegaLegendary' });
+    await made.run({ boss: 'Mega Sunflora', tier: 'MegaLegendary' });
     expect(made.pokebattler.asked[0]).toMatchObject({
-      boss: 'CHANDELURE_MEGA',
+      boss: 'SUNFLORA_MEGA',
       raidLevel: 'RAID_LEVEL_MEGA_5',
     });
   });
@@ -1269,18 +1270,18 @@ describe('/counters: a mega newer than the game data', () => {
   it('says what Pokebattler says of a name it does not know', async () => {
     const made = setup({ raidBosses: listed() });
     made.pokebattler.known = new Set();
-    expect(told(await made.run({ boss: 'Mega Chandelure' }))).toMatch(
-      /^Pokebattler does not know Mega Chandelure as a boss of /u,
+    expect(told(await made.run({ boss: 'Mega Sunflora' }))).toMatch(
+      /^Pokebattler does not know Mega Sunflora as a boss of /u,
     );
   });
 
   it('refuses a shadow tier, and moves it does not know', async () => {
     const made = setup({ raidBosses: listed() });
-    expect(told(await made.run({ boss: 'Mega Chandelure', tier: 'shadow:T5' }))).toBe(
-      'Mega Chandelure is never the boss of a shadow raid.',
+    expect(told(await made.run({ boss: 'Mega Sunflora', tier: 'shadow:T5' }))).toBe(
+      'Mega Sunflora is never the boss of a shadow raid.',
     );
-    expect(told(await made.run({ boss: 'Mega Chandelure', moveset: 'Hex / Shadow Ball' }))).toMatch(
-      /is not a moveset of Mega Chandelure/u,
+    expect(told(await made.run({ boss: 'Mega Sunflora', moveset: 'Hex / Shadow Ball' }))).toMatch(
+      /is not a moveset of Mega Sunflora/u,
     );
     expect(made.pokebattler.asked).toEqual([]);
   });
@@ -1320,8 +1321,8 @@ describe('/counters: a mega newer than the game data', () => {
   it('offers a boss listed in two tiers once while typing', async () => {
     const list = listed();
     const rows = list.bosses();
-    const row = rows.find((one) => one.name === 'Mega Chandelure');
-    if (!row) throw new Error('no Mega Chandelure on the list');
+    const row = rows.find((one) => one.name === 'Mega Sunflora');
+    if (!row) throw new Error('no Mega Sunflora on the list');
     Object.assign(list, {
       bosses: () => [...rows, { ...row, tier: { level: 'SuperMega' as const, shadow: false } }],
     });
@@ -1329,11 +1330,11 @@ describe('/counters: a mega newer than the game data', () => {
     const interaction = fakeAutocomplete({
       commandName: 'counters',
       focusedName: 'boss',
-      focused: 'mega chand',
+      focused: 'mega sunf',
     });
     await made.router.handle(interaction as never);
     const offered = (interaction.respond.mock.calls[0]?.[0] ?? []) as readonly { name: string }[];
-    expect(offered.filter((one) => one.name === 'Mega Chandelure')).toHaveLength(1);
+    expect(offered.filter((one) => one.name === 'Mega Sunflora')).toHaveLength(1);
   });
 
   it('keeps refusing a name that is no mega of a known species', async () => {
@@ -1358,14 +1359,14 @@ describe('/counters: a mega newer than the game data', () => {
       await made.router.handle(interaction as never);
       return (interaction.respond.mock.calls[0]?.[0] ?? []) as { name: string; value: string }[];
     };
-    expect(await asking('boss', 'mega chand')).toContainEqual({
-      name: 'Mega Chandelure',
-      value: 'Mega Chandelure',
+    expect(await asking('boss', 'mega sunf')).toContainEqual({
+      name: 'Mega Sunflora',
+      value: 'Mega Sunflora',
     });
     expect(await asking('boss', 'yveltal')).not.toContainEqual(
-      expect.objectContaining({ name: 'Mega Chandelure' }),
+      expect.objectContaining({ name: 'Mega Sunflora' }),
     );
-    expect(await asking('moveset', '', { boss: 'Mega Chandelure' })).toEqual([
+    expect(await asking('moveset', '', { boss: 'Mega Sunflora' })).toEqual([
       { name: 'Average of all movesets', value: 'average' },
     ]);
   });

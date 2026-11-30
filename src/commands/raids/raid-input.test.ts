@@ -496,6 +496,7 @@ describe('trainBossChoices', () => {
       'Staravia',
       'Staraptor',
       'Mega Starmie',
+      'Mega Staraptor',
       'Furfrou (Star Trim)',
     ]);
     // A boss with the letters in the middle of its name is not found by them, as elsewhere.

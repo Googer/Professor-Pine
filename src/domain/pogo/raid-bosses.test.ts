@@ -73,13 +73,13 @@ describe('resolveBoss', () => {
   });
 
   it('takes a costume newer than the game master for the species the feed names it as', () => {
-    const boss = { pokemonId: 'PIKACHU', form: 'PIKACHU_GLASS_HELMET_2026' };
+    const boss = { pokemonId: 'PIKACHU', form: 'PIKACHU_GLASS_HELMET_2099' };
     expect(resolveBoss(catalogue, { ...boss, name: 'Pikachu' })?.key).toBe('pikachu');
     expect(resolveBoss(catalogue, { ...boss, name: ' pikachu ' })?.key).toBe('pikachu');
   });
 
   it('takes a costume for the species by the form part and the name, however the name is written', () => {
-    const boss = { pokemonId: 'PIKACHU', form: 'PIKACHU_GLASS_HELMET_2026' };
+    const boss = { pokemonId: 'PIKACHU', form: 'PIKACHU_GLASS_HELMET_2099' };
     expect(resolveBoss(catalogue, { ...boss, name: 'Astronaut Pikachu' })?.key).toBe('pikachu');
     expect(resolveBoss(catalogue, boss)).toBeUndefined();
   });
@@ -147,7 +147,7 @@ describe('resolveBoss', () => {
       resolveBoss(catalogue, { pokemonId, form, name, ...(tier ? { tier } : {}) })?.key;
     // A row of the old feed.
     expect(key('PIKACHU', null, 'Pikachu')).toBe('pikachu');
-    expect(key('PIKACHU', 'PIKACHU_GLASS_HELMET_2026', 'Pikachu')).toBe('pikachu');
+    expect(key('PIKACHU', 'PIKACHU_GLASS_HELMET_2099', 'Pikachu')).toBe('pikachu');
     // The picture names no form, the name does.
     expect(key('GIRATINA', null, 'Giratina (Origin)')).toBe('giratina_origin');
     expect(key('GIRATINA', null, 'Giratina')).toBe('giratina_altered');
@@ -298,7 +298,7 @@ describe('effectiveBosses: the feed alone', () => {
   it('makes one boss of two feed rows that are one Pokémon in one tier', () => {
     const merged = effectiveBosses(
       [
-        feedBoss('PIKACHU', T1, { form: 'PIKACHU_GLASS_HELMET_2026', name: 'Pikachu' }),
+        feedBoss('PIKACHU', T1, { form: 'PIKACHU_GLASS_HELMET_2099', name: 'Pikachu' }),
         feedBoss('PIKACHU', T1, { shiny: true, name: 'Pikachu' }),
         feedBoss('PIKACHU', T3, { name: 'Pikachu' }),
       ],
@@ -307,7 +307,7 @@ describe('effectiveBosses: the feed alone', () => {
       NOW,
     );
     expect(merged.map((b) => [b.key, b.tier.level, b.shiny, b.form])).toEqual([
-      ['pikachu', 'T1', true, 'PIKACHU_GLASS_HELMET_2026'],
+      ['pikachu', 'T1', true, 'PIKACHU_GLASS_HELMET_2099'],
       ['pikachu', 'T3', false, null],
     ]);
   });
@@ -315,7 +315,7 @@ describe('effectiveBosses: the feed alone', () => {
   it('says a boss is costumed when a row of it in its tier is (plan 8R-4)', () => {
     const bosses = effectiveBosses(
       [
-        feedBoss('PIKACHU', T1, { form: 'PIKACHU_GLASS_HELMET_2026', name: 'Astronaut Pikachu' }),
+        feedBoss('PIKACHU', T1, { form: 'PIKACHU_GLASS_HELMET_2099', name: 'Astronaut Pikachu' }),
         feedBoss('PIKACHU', T1, { name: 'Pikachu' }),
         feedBoss('PIKACHU', T3, { name: 'Pikachu' }),
         feedBoss('ZUBAT', T1, {
@@ -572,7 +572,7 @@ describe('effectiveBosses: an add moves its boss within its kind of raid (plan 8
 
   it('keeps costumes apart: an add of a costume moves nothing, and a plain add no costume', () => {
     const rows = [
-      feedBoss('PIKACHU', T1, { form: 'PIKACHU_GLASS_HELMET_2026', name: 'Astronaut Pikachu' }),
+      feedBoss('PIKACHU', T1, { form: 'PIKACHU_GLASS_HELMET_2099', name: 'Astronaut Pikachu' }),
       feedBoss('PIKACHU', T3, { name: 'Pikachu' }),
     ];
     const costume = effectiveBosses(

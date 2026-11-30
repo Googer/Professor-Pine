@@ -735,7 +735,7 @@ describe('loadSettings', () => {
 
   it('knows where the megas’ portraits are listed without being told, and takes another', () => {
     expect(loadSettings(writeSettings(() => undefined)).gameData.megaPortraitsUrl).toBe(
-      'https://api.github.com/repos/PokeMiners/pogo_assets/git/trees/master:Images/Mega%20Portraits%20512x512',
+      'https://api.github.com/repos/JabLuszko/pogo_assets/git/trees/master:Images/Mega%20Portraits%20512x512',
     );
     const other = writeSettings((s) => {
       (s.gameData as Record<string, unknown>).megaPortraitsUrl = 'https://example.test/portraits';

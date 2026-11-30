@@ -31,12 +31,13 @@ export function croppedPicture(address: string): string {
 }
 
 /**
- * Where the portraits of megas are served from: PokeMiners' `Images/Mega Portraits 512x512`
- * (the space encoded). A mega whose icon the icon list lacks shows its portrait (2026-10-23: 13
+ * Where the portraits of megas are served from: `Images/Mega Portraits 512x512` (the space
+ * encoded) of JabLuszko's `pogo_assets`, the fork PokeMiners merges from, which has the new ones
+ * first (2026-11-29: Mega Clefable's). A mega whose icon the icon list lacks shows its portrait (2026-10-23: 13
  * of 61 megas, the newest; Leek Duck's own icon of Mega Malamar is a poor render).
  */
 export const MEGA_PORTRAIT_BASE =
-  'https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Mega%20Portraits%20512x512/';
+  'https://raw.githubusercontent.com/JabLuszko/pogo_assets/master/Images/Mega%20Portraits%20512x512/';
 
 /**
  * An icon file as this module uses it: `pm<dex>.icon.png` or `pm<dex>.f<FORM>.icon.png`. The
@@ -67,7 +68,7 @@ export function iconNamesOf(listing: unknown): string[] {
 }
 
 /**
- * The portrait names in a listing of PokeMiners' `Images/Mega Portraits 512x512`, as
+ * The portrait names in a listing of `Images/Mega Portraits 512x512`, as
  * `iconNamesOf` reads the icons'; throws when it is no listing or names no portrait.
  */
 export function portraitNamesOf(listing: unknown): string[] {

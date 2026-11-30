@@ -25,7 +25,7 @@ const legacy = JSON.parse(
 const catalogue = catalogueFixture();
 
 /** In the legacy data but not in the game master, so the new bot cannot know them. */
-const NOT_IN_GAME_MASTER = ['basculegion', 'sliggoo_hisuian', 'goodra_hisuian'];
+const NOT_IN_GAME_MASTER = ['basculegion'];
 /**
  * Where the legacy Pokebattler name was wrong and the derived name is used instead: Torracat and
  * Incineroar were both listed as LITTEN, and the White-Striped Basculin entry was typed by hand

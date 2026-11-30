@@ -79,7 +79,7 @@
   },
   "autoAssignRole": false,
   "gameData": {
-    "gameMasterUrl": "https://raw.githubusercontent.com/PokeMiners/game_masters/master/latest/latest.json",
+    "gameMasterUrl": "https://raw.githubusercontent.com/alexelgt/game_masters/master/GAME_MASTER.json",
     "textUrl": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Texts/Latest%20APK/English.txt",
     "iconsUrl": "https://api.github.com/repos/PokeMiners/pogo_assets/git/trees/master:Images/Pokemon/Addressable%20Assets",
     "refreshHours": 24

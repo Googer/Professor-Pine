@@ -223,9 +223,9 @@ describe('/want', () => {
     expect(asked.deferReply).not.toHaveBeenCalled();
     const dialog = shownDialog(asked);
     expect(dialog.title).toBe('Machamp: what for?');
-    // Its Submit names the six boxes it shows (B3).
+    // Its Submit names the six boxes it shows (B3), and the Costumes field (Machamp has one).
     // Then its per-open token (plan 8X-F).
-    expect(dialog.custom_id).toMatch(/^wantbox:p68:set2:1r:0:0:~[0-9a-z]+$/);
+    expect(dialog.custom_id).toMatch(/^wantbox:p68:set2:1r:1:0:~[0-9a-z]+$/);
     // A first want: every box that can happen, none ticked (Matt's R-M2).
     expect(boxesOf(dialog)).toEqual([
       ['raids', 'Raids', false],
@@ -1025,11 +1025,11 @@ describe('/want: the Pokémon dialog (plan 8R-4)', () => {
     const catalogue = catalogueFixture();
     const feed = [
       {
-        pokemonId: 'ZUBAT',
+        pokemonId: 'EKANS',
         form: null,
         tier: { level: 'T1', shadow: false },
         shiny: false,
-        name: 'Zubat wearing a top hat',
+        name: 'Ekans wearing a top hat',
       },
     ] as const;
     const bosses = () =>
@@ -1046,8 +1046,8 @@ describe('/want: the Pokémon dialog (plan 8R-4)', () => {
         autoset: () => undefined,
       },
     });
-    expect(labels(await opened(made, 'Zubat'))).toContain('Only costumed Zubat');
-    expect(labels(await opened(setup(), 'Zubat'))).not.toContain('Only costumed Zubat');
+    expect(labels(await opened(made, 'Ekans'))).toContain('Only costumed Ekans');
+    expect(labels(await opened(setup(), 'Ekans'))).not.toContain('Only costumed Ekans');
   });
 
   it('shows Costumes for a Pokémon an event on lists costumed among its spawns (review R7)', async () => {
@@ -1056,17 +1056,17 @@ describe('/want: the Pokémon dialog (plan 8R-4)', () => {
       eventSpawns: {
         sightingsAt: (at) => {
           asked.push(at);
-          return [{ key: 'zubat', dex: 41, costumed: true }];
+          return [{ key: 'ekans', dex: 23, costumed: true }];
         },
       },
     });
-    expect(labels(await opened(made, 'Zubat'))).toContain('Only costumed Zubat');
+    expect(labels(await opened(made, 'Ekans'))).toContain('Only costumed Ekans');
     expect(asked.length).toBeGreaterThan(0);
     // Listed plain only: no costume to ask about.
     const plain = setup([], [], {
-      eventSpawns: { sightingsAt: () => [{ key: 'zubat', dex: 41, costumed: false }] },
+      eventSpawns: { sightingsAt: () => [{ key: 'ekans', dex: 23, costumed: false }] },
     });
-    expect(labels(await opened(plain, 'Zubat'))).not.toContain('Only costumed Zubat');
+    expect(labels(await opened(plain, 'Ekans'))).not.toContain('Only costumed Ekans');
   });
 
   it('keeps Unown’s letters apart: no Which field, a letter’s own dialog', async () => {
@@ -1747,8 +1747,10 @@ describe('/want: the list of choices', () => {
       'Starly',
       'Staryu',
       'Staravia',
-      'Staraptor',
+      'Staraptor (every form)',
+      'Staraptor (base form)',
       'Mega Starmie',
+      'Mega Staraptor',
       // Found by the word of a trim, not by a name: after the names.
       'Furfrou (every form)',
       'Furfrou (Star Trim)',

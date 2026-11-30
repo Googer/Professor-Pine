@@ -463,11 +463,11 @@ describe('renderTrainPost', () => {
   });
 
   it('shows the catch CP of a mega the game master does not have yet, on a raid train alone', () => {
-    const raidTrain = onRoute([4], 0, { boss: { name: 'Mega Chandelure' } });
+    const raidTrain = onRoute([4], 0, { boss: { name: 'Mega Sunflora' } });
     const facts = lines(raidTrain).join('\n');
     expect(facts).toMatch(/\*\*Catch CP\*\* \d+–\d+ · \d+–\d+/);
     expect(facts).not.toMatch(/Weaknesses/);
-    const maxTrain = onRoute([4], 0, { kind: 'dynamax', boss: { name: 'Mega Chandelure' } });
+    const maxTrain = onRoute([4], 0, { kind: 'dynamax', boss: { name: 'Mega Sunflora' } });
     expect(lines(maxTrain).join('\n')).not.toMatch(/Catch CP/);
   });
 

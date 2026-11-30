@@ -61,7 +61,7 @@ export interface GameDataOptions {
    */
   iconsUrl?: string;
   /**
-   * The listing of the megas' portraits (PokeMiners' `Images/Mega Portraits 512x512`),
+   * The listing of the megas' portraits (JabLuszko's `Images/Mega Portraits 512x512`),
    * downloaded with the icons and kept in the same list: a mega the icon list lacks shows its
    * portrait. Only asked for together with `iconsUrl`.
    */

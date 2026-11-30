@@ -587,14 +587,14 @@ export const settingsObject = z.strictObject({
      */
     iconsUrl: z.url({ protocol: /^https?$/ }),
     /**
-     * Address of the listing of the megas' portraits (PokeMiners' `Images/Mega Portraits
-     * 512x512`), downloaded with the icons: a mega the icon list lacks shows its portrait. Not
-     * needed in the file (2026-10-23).
+     * Address of the listing of the megas' portraits (`Images/Mega Portraits 512x512` of
+     * JabLuszko's `pogo_assets`, where `MEGA_PORTRAIT_BASE` serves them from), downloaded with the
+     * icons: a mega the icon list lacks shows its portrait. Not needed in the file (2026-10-23).
      */
     megaPortraitsUrl: z
       .url({ protocol: /^https?$/ })
       .default(
-        'https://api.github.com/repos/PokeMiners/pogo_assets/git/trees/master:Images/Mega%20Portraits%20512x512',
+        'https://api.github.com/repos/JabLuszko/pogo_assets/git/trees/master:Images/Mega%20Portraits%20512x512',
       ),
     refreshHours: z.number().int().min(1).max(168),
   }),
