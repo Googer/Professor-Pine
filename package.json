@@ -64,7 +64,7 @@
     "kysely": "^0.29.9",
     "leaflet": "^1.9.4",
     "minisearch": "^7.2.0",
-    "mysql2": "^3.24.6",
+    "mysql2": "~3.24.6",
     "onnxruntime-node": "1.31.1",
     "pino": "^10.4.0",
     "polyclip-ts": "^0.16.8",
@@ -90,7 +90,7 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "glob": "^14.0.3",
-    "minimatch": "^11.0.3"
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.10"
   }
 }

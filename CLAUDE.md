@@ -100,7 +100,7 @@ These are the rules that hold in every area. Each subsystem's own conventions ar
 
 ### Language and tests
 
-- Node 26, TypeScript 6.0.x (not 7: typescript-eslint requires `<6.1.0`), ESM only. Relative imports use the `.js` extension.
+- Node 26, TypeScript 6.0.x (not 7: typescript-eslint requires `<6.1.0`), ESM only. mysql2 stays on 3.24.x (`~3.24.6`, 2026-12-02): 3.25 and newer refuse to fetch MySQL's RSA public key without TLS, and Pine connects without TLS on the stack's own network, so every connection fails (`caching_sha2_password`). Before moving on, connect over TLS or give the key with `serverPublicKey`; `allowPublicKeyRetrieval` would only switch the check off. Relative imports use the `.js` extension.
 - Dependencies stay current (Matt, 2026-10-16): a package added or updated is its latest stable release; Node and MySQL follow their current LTS (MySQL 9.7 in the stack and the tests since 2026-11-07; Node 26), images included. A version held back is held only for a stated reason, written where the pin is. `npm outdated` showing anything else is a follow-up to do, not to leave.
 - `strict` and `noUncheckedIndexedAccess` are on. No `any` without a line comment justifying it.
 - Tests are colocated: `*.test.ts` (unit, no Docker) and `*.db.test.ts` (needs Docker). Test against real MySQL and real pino loggers (`test/support/`) rather than mocks. Tests never use the network. Every helper and fake: `testing.md`.
