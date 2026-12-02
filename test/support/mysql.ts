@@ -86,6 +86,8 @@ export async function startDatabase(options: { legacySchema: boolean }): Promise
     user: container.getUsername(),
     password: container.getUserPassword(),
     database: container.getDatabase(),
+    // A throwaway server over TCP, without TLS: see `DbConfig.allowPublicKeyRetrieval`.
+    allowPublicKeyRetrieval: true,
   };
   const pool = openPool(config);
   if (options.legacySchema) {
@@ -103,6 +105,7 @@ async function startSharedDatabase(shared: SharedMysql, legacySchema: boolean) {
     port: shared.port,
     user: shared.adminUser,
     password: shared.adminPassword,
+    allowPublicKeyRetrieval: true,
     multipleStatements: true,
   });
   try {
@@ -125,6 +128,8 @@ async function startSharedDatabase(shared: SharedMysql, legacySchema: boolean) {
     user: name,
     password: 'pine',
     database: name,
+    // A throwaway server over TCP, without TLS: see `DbConfig.allowPublicKeyRetrieval`.
+    allowPublicKeyRetrieval: true,
   };
   const pool = openPool(config);
   if (legacySchema) {
@@ -136,6 +141,7 @@ async function startSharedDatabase(shared: SharedMysql, legacySchema: boolean) {
       port: shared.port,
       user: shared.adminUser,
       password: shared.adminPassword,
+      allowPublicKeyRetrieval: true,
     });
     try {
       await dropper.query(`drop database if exists \`${name}\``);
