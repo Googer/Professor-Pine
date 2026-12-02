@@ -155,3 +155,22 @@ Then run `./pine update`. If you already updated, run `./pine restart` after the
 
 @Pine Admins Questions? Ask here.
 ```
+
+## 6. The official post of 2.1.8
+
+**Not posted yet.** Drafted on 2026-12-02 (Matt: "also generate release notes / changelog for it even though it's just dependency updates"). One message, under Discord's 2,000 characters. Section 5 (2.1.5 to 2.1.7) was not posted yet either: post it first, since its 2.1.7 asks admins to change a setting. `@Pine Admins`: retype it so that it pings.
+
+```md
+**v2.1.8 Released**
+
+A small release: updates to what Pine is built on, for security fixes published this week.
+
+- `ws`, which carries Pine's connection to Discord: a peer could make it buffer replies until it ran out of memory. Pine only connects to Discord, so the risk was low
+- `glob` and `minimatch`, which the web server uses to find its files at startup: long patterns could take a very long time or a lot of memory. Pine only gives them one fixed pattern
+- `cross-spawn`, used by the development tools: on Windows it could run a different command than intended. It isn't part of the bot itself
+- A newer version of the build tool (`vite`)
+
+Update with `./pine update`. No new commands to deploy, no change to the database or the settings. If you're coming from 2.1.6 or older, read the 2.1.7 notes first: its game data address has to be changed in your `pine-settings.json`.
+
+@Pine Admins Questions? Ask here.
+```
