@@ -1,6 +1,6 @@
 {
   "name": "professor-pine",
-  "version": "2.1.8",
+  "version": "2.1.9",
   "description": "Professor Pine Discord bot for Pokemon Go",
   "private": true,
   "type": "module",
@@ -64,7 +64,7 @@
     "kysely": "^0.29.9",
     "leaflet": "^1.9.4",
     "minisearch": "^7.2.0",
-    "mysql2": "~3.24.6",
+    "mysql2": "^3.26.0",
     "onnxruntime-node": "1.31.1",
     "pino": "^10.4.0",
     "polyclip-ts": "^0.16.8",

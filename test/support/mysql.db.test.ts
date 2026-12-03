@@ -55,6 +55,7 @@ describe('startDatabase', () => {
         port: admin.port,
         user: admin.adminUser,
         password: admin.adminPassword,
+        allowPublicKeyRetrieval: true,
       });
       try {
         const [rows] = await pool.query('show databases like ?', [name]);

@@ -31,6 +31,9 @@ services:
       MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?DB_ROOT_PASSWORD must be set in .env}
     volumes:
       - mysql-data:/var/lib/mysql
+      # Its Unix socket, which the bot connects through (DB_SOCKET): MySQL's folder for it, whose
+      # owner and mode the new volume takes from the image (mysql, 1777).
+      - mysql-socket:/var/run/mysqld
     healthcheck:
       # Over TCP: the server the image runs while it creates a new database listens on no port.
       test: ['CMD-SHELL', 'MYSQL_PWD="$$MYSQL_ROOT_PASSWORD" mysqladmin ping -h 127.0.0.1 -uroot']
@@ -55,7 +58,10 @@ services:
     image: professor-pine:${COMPOSE_PROJECT_NAME:-pine}
     env_file: ${PINE_ENV_FILE:-.env}
     environment:
-      # Inside the stack the database is the `mysql` service, whatever `.env` says.
+      # Inside the stack the database is the `mysql` service, whatever `.env` says: through its
+      # Unix socket, the volume `mysql-socket`. mysql2 signs in to MySQL 9 over TCP only with TLS
+      # or a pinned key, and needs neither through a socket; DB_HOST and DB_PORT are not used then.
+      DB_SOCKET: /var/run/mysqld/mysqld.sock
       DB_HOST: mysql
       DB_PORT: '3306'
       NODE_ENV: production
@@ -74,6 +80,8 @@ services:
     volumes:
       - ${PINE_SETTINGS:-./pine-settings.json}:/app/data/settings.json:ro
       - pine-var:/app/var
+      # MySQL's socket (DB_SOCKET, above). Connecting needs no write to the folder.
+      - mysql-socket:/var/run/mysqld:ro
       - ${LEGACY_PARTIES_DIR:-./legacy-parties}:/legacy-parties:ro
       # The index root, not a server's folder: the import swaps a server's folder inside it.
       - ${LEGACY_INDEX_DIR:-./legacy-index}:/legacy-index:ro
@@ -281,6 +289,8 @@ services:
 
 volumes:
   mysql-data:
+  # MySQL's Unix socket, shared with the bot. MySQL makes the socket anew at every start.
+  mysql-socket:
   pine-var:
   # The backup's last result, which the watchdog reads.
   ops:

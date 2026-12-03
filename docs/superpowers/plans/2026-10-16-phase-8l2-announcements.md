@@ -174,3 +174,20 @@ Update with `./pine update`. No new commands to deploy, no change to the databas
 
 @Pine Admins Questions? Ask here.
 ```
+
+## 7. The official post of 2.1.9
+
+**Not posted yet.** Drafted on 2026-12-02. One message, under Discord's 2,000 characters. Post sections 5 and 6 first if they haven't gone out. `@Pine Admins`: retype it so that it pings.
+
+```md
+**v2.1.9 Released**
+
+Another small release, this time for how Pine talks to its database.
+
+- Pine now connects to MySQL through MySQL's local socket file instead of a network connection inside the stack. The newest version of Pine's MySQL library (`mysql2`) won't sign in to MySQL 8.4 or 9 over a plain network connection anymore, since that could expose the password. The socket is private to the stack, so none of that applies
+- `mysql2` is updated to 3.26.0
+
+Update with `./pine update`. MySQL restarts once during the update, since its container gets a new shared folder for the socket. No new commands to deploy, no change to the database, and nothing to change in `.env` or `pine-settings.json`. If you run Pine outside Docker, set `DB_SOCKET` in `.env` to your MySQL's socket path.
+
+@Pine Admins Questions? Ask here.
+```

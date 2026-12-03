@@ -28,6 +28,13 @@ export const envSchema = z
       blankToUndefined,
       z.coerce.number().int().min(1).max(65535).default(3306),
     ),
+    /**
+     * MySQL's Unix socket, which the bot connects through instead of DB_HOST and DB_PORT when it
+     * is set: the stack's (`compose.yaml`). mysql2 3.25 and newer sign in to MySQL 8.4 and 9
+     * (`caching_sha2_password`) over TCP only with TLS, a pinned key or its check switched off;
+     * a socket needs none of them.
+     */
+    DB_SOCKET: optional(z.string().min(1)),
     DB_USER: z.string().min(1),
     DB_PASSWORD: z.string().default(''),
     DB_SCHEMA: z
