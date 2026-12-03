@@ -128,7 +128,7 @@ To update: `./pine update` (it backs up first and migrates the database), then `
 
 ## 5. The official post of 2.1.5 to 2.1.7
 
-**Not posted yet.** Drafted on 2026-11-29 (Matt: "Also generate release notes for 2.1.5 - 2.1.7 (last announced version was 2.1.4)"). One message, under Discord's 2,000 characters. The releases are in order, oldest first (Matt). Only 2.1.7 asks something of the admins: the address in their `pine-settings.json`. `@Pine Admins`: retype it so that it pings.
+**Posted by Matt by 2026-12-02.** Drafted on 2026-11-29 (Matt: "Also generate release notes for 2.1.5 - 2.1.7 (last announced version was 2.1.4)"). One message, under Discord's 2,000 characters. The releases are in order, oldest first (Matt). Only 2.1.7 asks something of the admins: the address in their `pine-settings.json`. `@Pine Admins`: retype it so that it pings.
 
 ```md
 **v2.1.5 to v2.1.7 Released**
@@ -158,7 +158,7 @@ Then run `./pine update`. If you already updated, run `./pine restart` after the
 
 ## 6. The official post of 2.1.8
 
-**Not posted yet.** Drafted on 2026-12-02 (Matt: "also generate release notes / changelog for it even though it's just dependency updates"). One message, under Discord's 2,000 characters. Section 5 (2.1.5 to 2.1.7) was not posted yet either: post it first, since its 2.1.7 asks admins to change a setting. `@Pine Admins`: retype it so that it pings.
+**Not posted on its own:** folded into section 8. Drafted on 2026-12-02 (Matt: "also generate release notes / changelog for it even though it's just dependency updates"). One message, under Discord's 2,000 characters. Section 5 (2.1.5 to 2.1.7) was not posted yet either: post it first, since its 2.1.7 asks admins to change a setting. `@Pine Admins`: retype it so that it pings.
 
 ```md
 **v2.1.8 Released**
@@ -177,7 +177,7 @@ Update with `./pine update`. No new commands to deploy, no change to the databas
 
 ## 7. The official post of 2.1.9
 
-**Not posted yet.** Drafted on 2026-12-02. One message, under Discord's 2,000 characters. Post sections 5 and 6 first if they haven't gone out. `@Pine Admins`: retype it so that it pings.
+**Not posted on its own:** folded into section 8. Drafted on 2026-12-02. One message, under Discord's 2,000 characters. Post sections 5 and 6 first if they haven't gone out. `@Pine Admins`: retype it so that it pings.
 
 ```md
 **v2.1.9 Released**
@@ -188,6 +188,29 @@ Another small release, this time for how Pine talks to its database.
 - `mysql2` is updated to 3.26.0
 
 Update with `./pine update`. MySQL restarts once during the update, since its container gets a new shared folder for the socket. No new commands to deploy, no change to the database, and nothing to change in `.env` or `pine-settings.json`. If you run Pine outside Docker, set `DB_SOCKET` in `.env` to your MySQL's socket path.
+
+@Pine Admins Questions? Ask here.
+```
+
+## 8. The official post of 2.1.8 and 2.1.9
+
+**Not posted yet.** Drafted on 2026-12-02 (Matt: "can you give me a copy-paste for 2.1.8 + 2.1.9 as a single post?"): sections 6 and 7 in one message, under Discord's 2,000 characters. `@Pine Admins`: retype it so that it pings.
+
+```md
+**v2.1.8 and v2.1.9 Released**
+
+Two small releases: updates to what Pine is built on, mostly for security fixes published this week.
+
+**2.1.8**
+- `ws`, which carries Pine's connection to Discord: a peer could make it buffer replies until it ran out of memory. Pine only connects to Discord, so the risk was low
+- `glob` and `minimatch`, which the web server uses to find its files at startup: long patterns could take a very long time or a lot of memory. Pine only gives them one fixed pattern
+- `cross-spawn`, used by the development tools: on Windows it could run a different command than intended. It isn't part of the bot itself
+- A newer version of the build tool (`vite`)
+
+**2.1.9**
+- Pine now connects to MySQL through MySQL's local socket file instead of a network connection inside the stack. The newest version of Pine's MySQL library (`mysql2`, now 3.26.0) won't sign in to MySQL 8.4 or 9 over a plain network connection anymore, since that could expose the password. The socket is private to the stack, so none of that applies
+
+Update with `./pine update`. MySQL restarts once during the update, since its container gets a new shared folder for the socket. No new commands to deploy, no change to the database, and nothing to change in `.env` or `pine-settings.json`. If you run Pine outside Docker, set `DB_SOCKET` in `.env` to your MySQL's socket path. If you're coming from 2.1.6 or older, read the 2.1.7 notes first: its game data address has to be changed in your `pine-settings.json`.
 
 @Pine Admins Questions? Ask here.
 ```
