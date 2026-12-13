@@ -214,3 +214,23 @@ Update with `./pine update`. MySQL restarts once during the update, since its co
 
 @Pine Admins Questions? Ask here.
 ```
+
+## 9. The official post of 2.1.10
+
+**Not posted yet.** Drafted on 2026-12-13 (Matt: "also generate release notes for 2.1.10"). One message, under Discord's 2,000 characters. `@Pine Admins`: retype it so that it pings.
+
+```md
+**v2.1.10 Released**
+
+A small release: updates to what Pine is built on, with a few security fixes.
+
+- `fastify`, the web server behind the map and the other web pages. Two of its four security fixes are rated high. In the first, someone who disconnected at the right moment could get past a login check; Pine's pages don't do the slow work that needs, so the risk was low. In the second, a request sent in lots of tiny pieces could use up a lot of memory
+- `mysql2`, which Pine uses to talk to its database: several security fixes for bad data coming from the database server. Pine only connects to its own, so the risk was low
+- The Cloudflare tunnel (`cloudflared` 2026.12.0): better reconnecting after Cloudflare moves an account to another region
+- The map's drawing tools (`leaflet-geoman`): small fixes to the toolbar and its buttons
+- Newer versions of the development tools. They aren't part of the bot itself
+
+Update with `./pine update`. MySQL and the Cloudflare tunnel (if you use it) restart once during the update, since there's a newer image of each. No new commands to deploy, no change to the database or the settings. If you're coming from 2.1.6 or older, read the 2.1.7 notes first: its game data address has to be changed in your `pine-settings.json`.
+
+@Pine Admins Questions? Ask here.
+```
