@@ -3,6 +3,7 @@ import { startDatabase, type TestDatabase } from '../../../test/support/mysql.js
 import { pino } from 'pino';
 import { createDb } from '../kysely.js';
 import { runMigrations } from '../migrator.js';
+import type { DB } from '../types.js';
 import { CutoverRepository } from './cutover-repository.js';
 
 const HOME = '412345678901234567';
@@ -27,7 +28,7 @@ async function read<T>(
   database: TestDatabase,
   work: (repository: CutoverRepository) => Promise<T>,
 ): Promise<T> {
-  const db = createDb<unknown>(database.config);
+  const db = createDb<DB>(database.config);
   try {
     return await db
       .transaction()

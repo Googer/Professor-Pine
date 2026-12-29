@@ -9,6 +9,7 @@ import {
 } from './migrations/2026_10_09_000_baseline.js';
 import { migrations } from './migrations/index.js';
 import { migrationPlan, runMigrations } from './migrator.js';
+import type { DB } from './types.js';
 
 const silent = pino({ level: 'silent' });
 const ALL_TABLES =
@@ -539,7 +540,7 @@ describe('migrationPlan', () => {
 
   /** The plan, asked inside a read-only transaction as the cutover check asks it. */
   async function planOf(of: TestDatabase) {
-    const db = createDb<unknown>(of.config);
+    const db = createDb<DB>(of.config);
     try {
       return await db
         .transaction()
