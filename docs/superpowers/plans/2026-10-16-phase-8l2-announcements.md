@@ -251,7 +251,7 @@ A small release: updates to what Pine is built on. Nothing changes in how Pine w
 - The map's drawing tools (`leaflet-geoman`) and the search (`minisearch`): small updates
 - Newer versions of the development tools. They aren't part of the bot itself
 
-Update with `./pine update`. The Cloudflare tunnel (if you use it) restarts once during the update. No new commands to deploy, no change to the database or the settings. If you're coming from 2.1.6 or older, read the 2.1.7 notes first: its game data address has to be changed in your `pine-settings.json`.
+Update with `./pine update`. MySQL and the Cloudflare tunnel (if you use it) restart once during the update, since there's a newer image of each. No new commands to deploy, no change to the database or the settings. If you're coming from 2.1.6 or older, read the 2.1.7 notes first: its game data address has to be changed in your `pine-settings.json`.
 
 @Pine Admins Questions? Ask here.
 ```
