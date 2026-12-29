@@ -206,7 +206,7 @@ describe('/admin cleanup-legacy', () => {
     const pressed = await press(remove ?? '');
     expect(api.deleted).toHaveLength(27);
     expect(waits).toEqual(Array.from({ length: 26 }, () => 1_000));
-    const texts = pressed.editReply.mock.calls.map((call) => textOf(asV2(call[0] as never)));
+    const texts = pressed.editReply.mock.calls.map((call) => textOf(asV2(call[0])));
     expect(texts).toEqual([
       'Deleting 27 channels, one at a time: 10 done so far.',
       'Deleting 27 channels, one at a time: 20 done so far.',

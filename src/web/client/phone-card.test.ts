@@ -210,8 +210,8 @@ describe('the phone card on the page (review 8A-1, 8A-8)', () => {
   it('lets go of a form held in it when it closes, and only then (8A-1, N2)', () => {
     const { card, field, closed } = opened();
     const hold = holding();
-    expect(formPlace(field as unknown as HTMLElement)).toBe('card');
-    expect(hold.take(formPlace(field as unknown as HTMLElement))).toBeDefined();
+    expect(formPlace(field)).toBe('card');
+    expect(hold.take(formPlace(field))).toBeDefined();
     expect(hold.editing).toBe(true);
     // A Leaflet popup closing elsewhere (the place list, a gym's own) takes nothing of the card.
     hold.popupClosed();

@@ -2,6 +2,7 @@ import { REST } from 'discord.js';
 import { ConfigError, loadConfig, type Config } from '../config/index.js';
 import { dbConfigFrom } from '../db/db-config.js';
 import { createDb } from '../db/kysely.js';
+import type { DB } from '../db/types.js';
 import {
   CHECK_USAGE,
   checkFailed,
@@ -34,7 +35,7 @@ try {
   process.exit(1);
 }
 
-const db = createDb<unknown>(dbConfigFrom(config.env));
+const db = createDb<DB>(dbConfigFrom(config.env));
 try {
   const lines = await db
     .transaction()

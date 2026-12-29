@@ -5,12 +5,13 @@ import { startDatabase, type TestDatabase } from '../../test/support/mysql.js';
 import { TEST_SETTINGS_PATH } from '../../test/support/test-settings.js';
 import { loadSettings } from '../config/settings.js';
 import { createDb } from '../db/kysely.js';
+import type { DB } from '../db/types.js';
 import { cutoverCheck, type CheckLine } from './cutover-check.js';
 import { databaseStore } from './cutover-store.js';
 
 /** The whole check over a database of this shape, in a read-only transaction as the CLI runs it. */
 async function checkOf(database: TestDatabase): Promise<CheckLine[]> {
-  const db = createDb<unknown>(database.config);
+  const db = createDb<DB>(database.config);
   try {
     return await db
       .transaction()
